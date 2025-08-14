@@ -1,0 +1,29 @@
+*** Need IP public ***
+- Create an IP address
+ 	. Click on IP -> Addresses -> (+)
+ 		_ Set Address
+ 		_ Set port interface
+- Create a Pool of IP above
+ 	. Click on IP -> Pool -> (+)
+ 		Set name of pool and IP range.
+- Create profile of VPN
+ 	. Click on PPP -> Profile -> (+)
+ 		_ Set name of VPN
+ 		_ Set Local Address ( use IP getaway of IP above )
+ 		_ Set remote Address ( Pool name )
+- Create Secrets
+ 	. Click on PPP -> Secrets -> (+)
+ 		_ Set name of PPP Secret
+ 		_ Set password
+ 		_ Set its Service
+- Add VPN that we created in Setting
+ 	. Click on setting -> Network&internet -> VPN -> Add VPN
+ 		_ Set connection name
+ 		_ Set server name or address ( use IP public )
+ 		_ Choose VPN type
+ 		_ Set Pre-shared key ( set by your own )
+ 		_ Set Username ( name of our VPN )
+ 		_ Set password ( password of our VPN )
+- Test connect
+
+ 
